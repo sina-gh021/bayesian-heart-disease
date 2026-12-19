@@ -1,0 +1,4 @@
+# Optional local baseline. Install a matching PyTorch 2.5.1 CPU wheel first on Linux.
+tabpfn==0.1.11
+torch==2.5.1
+scikit-learn==1.6.1

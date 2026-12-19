@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.build-tmp/
+.env
+.env.*
+data/
+local-only/
+*.data
+*.ckpt
+*.cpkt
+*.pt
+*.pth
